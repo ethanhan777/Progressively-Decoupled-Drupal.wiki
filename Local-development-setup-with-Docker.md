@@ -89,6 +89,5 @@ composer require drupal/[module_name]
 ***
 
 ## Reference documentation
-
-https://wodby.com/docs/stacks/drupal/local/#usage
-https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
+* https://wodby.com/docs/stacks/drupal/local/#usage
+* https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
