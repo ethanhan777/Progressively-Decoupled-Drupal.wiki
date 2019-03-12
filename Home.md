@@ -9,10 +9,10 @@ https://dri.es/how-to-decouple-drupal-in-2019
 https://dri.es/headless-cms-rest-vs-jsonapi-vs-graphql
 
 # Continuous Integration
-[Continuous Integration with CircleCI](https://github.com/PRHC/Progressively-Decoupled-Drupal/wiki/Continuous-Integration-with-CircleCI)
+[Continuous Integration with CircleCI](https://github.com/ethanhan777/Progressively-Decoupled-Drupal/wiki/Continuous-Integration-with-CircleCI)
 
 # Local server setup
-[Local develment environment setup with Docker](https://github.com/PRHC/Progressively-Decoupled-Drupal/wiki/Local-development-setup-with-Docker)
+[Local develment environment setup with Docker](https://github.com/ethanhan777/Progressively-Decoupled-Drupal/wiki/Local-development-setup-with-Docker)
 
 # Drupal with composer
 https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
